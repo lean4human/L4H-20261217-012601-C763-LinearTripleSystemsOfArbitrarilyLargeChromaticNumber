@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012601-C763-LinearTripleSystemsOfArbitrarilyLargeChromaticNumber",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8853fde381dbdd481ae1ef8084f27e5d3785c789606a78521411d1096c55d2fb",
+      "source": {
+        "revision": "4e2622a019117219ce3a3afbbe69002761ab7255",
+        "path": "README.md",
+        "sha256": "ff7d0516f258f0f46e7606e5104f44d97841c358828afe83084f8ffebef00f64",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal",
+          "Bruce Rothschild"
+        ],
+        "locator": "Paul Erdős, András Hajnal and Bruce Rothschild, On chromatic number of graphs and set-systems, Lecture Notes in Mathematics 337, pp. 531–538 (1973). Theorem 2 with uniformity three and intersection threshold two, printed p. 532, scan p. 2.",
+        "prior_credit": "Erdős, Hajnal and Rothschild constructed high-chromatic uniform systems without a repeated pair. Erdős restated the triple-system case in item 6."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every infinite cardinal $\\kappa$, there is a triple system $H$ with $\\chi(H)>\\kappa$ in which no two distinct triples share a pair of vertices.",
+          "title": "Linear triple systems of arbitrarily large chromatic number",
+          "value": "This target records the full arbitrarily large chromatic scope of the common-pair obstruction."
+        },
+        "zh": {
+          "statement": "对每个无限基数 $\\kappa$，都存在三元组系 $H$，使 $\\chi(H)>\\kappa$，且任意两条不同超边都不共享一对顶点。",
+          "title": "具有任意大色数的线性三元组系",
+          "value": "该目标保留共对超边禁形构造的任意大色数范围。"
+        }
+      }
+    }
+  }
 }
